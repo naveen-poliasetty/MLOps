@@ -1,0 +1,16 @@
+database:
+
+  driver: "ODBC Driver 18 for SQL Server"
+  host: sqlserver
+  port: 1433
+  database: MLOPS
+  username: sa
+  password: YourStrong@Passw0rd
+
+loader:
+
+  csv_path: data-source/yellow_tripdata_2015-01.csv
+  chunk_size: 10000
+
+publisher:
+  batch_size: 10000
